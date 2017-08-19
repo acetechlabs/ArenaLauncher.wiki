@@ -1,4 +1,4 @@
-** Welcome to the Arena Launcher wiki!**
+**Welcome to the Arena Launcher wiki!**
 
 ***
 
@@ -13,7 +13,7 @@ Keeping simplicity to its core, Arena Launcher features tons of customizations i
 
 ***
 
-Some of the features are available only in the PRO version. You can get it here: 
+Some of the features are available only in the PRO version. Get it now:
 [Arena Launcher PRO](https://play.google.com/store/apps/details?id=in.acetechlabs.arenalauncherpro)
 
 
