@@ -1,4 +1,4 @@
-**# Welcome to the Arena Launcher wiki!**
+** Welcome to the Arena Launcher wiki!**
 
 ***
 
